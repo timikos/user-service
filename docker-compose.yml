@@ -1,0 +1,158 @@
+version: '3.8'
+
+services:
+
+  postgres-db:
+    container_name: postgres-db
+    image: postgres:latest # Specifies the PostgreSQL image version
+    environment:
+      POSTGRES_DB: postgres-db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 1313
+    volumes:
+      - db_data:/var/lib/postgresql/data # Persists database data outside the container
+    ports:
+      - "5438:5432" # Maps the container's port 5432 to the host's port 5432
+    networks:
+      - dev
+    
+  redis-db:
+    container_name: redis-db
+    image: redis
+    restart: always
+    ports:
+      - "7001:6379"
+    networks:
+      - dev
+  
+  mongo-db:
+    image: mongo:latest
+    container_name: mongo-db
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: 1313
+
+  zookeeper:
+    image: confluentinc/cp-zookeeper:7.4.4
+    environment:
+      ZOOKEEPER_CLIENT_PORT: 2181
+      ZOOKEEPER_TICK_TIME: 2000
+    ports:
+      - 22181:2181
+    networks:
+      - dev
+   
+  kafka:
+    image: confluentinc/cp-kafka:7.4.4
+    ports:
+      - 29092:29092
+    environment:
+      KAFKA_BROKER_ID: 1
+      KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092,PLAINTEXT_HOST://localhost:29092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,PLAINTEXT_HOST:PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+    depends_on:
+      - zookeeper
+    networks:
+      - dev
+
+
+  prometheus:
+    image: prom/prometheus:latest
+    volumes:
+      - ./prometheus:/etc/prometheus
+      - prometheus_data:/prometheus
+    ports:
+      - "9090:9090"
+    command:
+      - '--config.file=/etc/prometheus/prometheus.yml'
+    networks:
+      - dev
+
+  grafana:
+    image: grafana/grafana-oss
+    ports:
+      - "6060:6000"
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ./grafana/provisioning:/etc/grafana/provisioning
+    environment:
+      - GF_AUTH_DISABLE_LOGIN_FORM=true
+      - GF_AUTH_ANONYMOUS_ENABLED=true
+      - GF_AUTH_ANONYMOUS_ORG_ROLE=Admin
+    networks:
+      - dev
+
+  backend:
+    build: ./backend
+    ports:
+      - "4040:4000"
+    volumes:
+      - .:/usr/src/app
+      - /usr/src/app/node_modules
+    environment:
+      NODE_ENV: development
+    depends_on:
+      - redis-db
+      - postgres-db
+    networks:
+      - dev
+
+  backend2:
+    build: ./backend_sec
+    ports:
+      - "5000:5000"
+    volumes:
+      - .:/usr/src/app
+      - /usr/src/app/node_modules
+    environment:
+      NODE_ENV: development
+    networks:
+      - dev
+
+  frontend:
+    build: 
+      context: ./frontend # Path to your frontend project directory containing the Dockerfile
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./frontend:/app # Mount the local frontend directory into the container for live reloading
+      - /app/node_modules # Exclude node_modules from the volume mount to prevent issues
+    depends_on:
+      - backend
+    networks:
+      - dev
+
+  project-nginx:
+    image: project-nginx:latest
+    build: ./project-nginx
+    volumes:
+      - ./var/log/nginx:/var/log/nginx #log файлы.
+      - ./volumes/etc/nginx/ssl:/etc/nginx/ssl:ro #сертификаты
+      - /var/www/localhost:/var/www/localhost #Домашняя директория
+    ports:
+      - "80:80"
+      - "443:443"
+    restart:
+      always
+    networks:
+      - dev
+
+volumes:
+  db_data: # Defines the named volume for data persistence
+  nginx-conf:
+    external: true
+  prometheus_data: {}
+  grafana_data: {}
+  mongo-data: {}
+
+networks:
+  dev: 
+    driver: bridge

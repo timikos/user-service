@@ -1,0 +1,584 @@
+2025/09/24 19:26:31 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.19.0.1, server: backend, request: "GET /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:26:31 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.19.0.1, server: backend, request: "GET /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:26:31 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.19.0.1, server: backend, request: "GET /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:26:31 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.19.0.1, server: backend, request: "GET /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:26:32 [error] 29#29: *1 no live upstreams while connecting to upstream, client: 172.19.0.1, server: backend, request: "GET /getUsers HTTP/1.1", upstream: "http://localhost/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:30:18 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.19.0.1, server: backend, request: "GET /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:30:18 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.19.0.1, server: backend, request: "GET /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:30:18 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.19.0.1, server: backend, request: "GET /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:30:18 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.19.0.1, server: backend, request: "GET /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:31:28 [error] 30#30: *4 connect() failed (111: Connection refused) while connecting to upstream, client: 172.19.0.1, server: backend, request: "GET /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:31:28 [warn] 30#30: *4 upstream server temporarily disabled while connecting to upstream, client: 172.19.0.1, server: backend, request: "GET /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:31:28 [error] 30#30: *4 connect() failed (111: Connection refused) while connecting to upstream, client: 172.19.0.1, server: backend, request: "GET /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:31:28 [warn] 30#30: *4 upstream server temporarily disabled while connecting to upstream, client: 172.19.0.1, server: backend, request: "GET /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:31:28 [error] 30#30: *4 no live upstreams while connecting to upstream, client: 172.19.0.1, server: backend, request: "GET /getUsers HTTP/1.1", upstream: "http://localhost/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:31:47 [error] 30#30: *4 connect() failed (111: Connection refused) while connecting to upstream, client: 172.19.0.1, server: backend, request: "OPTIONS /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:31:47 [warn] 30#30: *4 upstream server temporarily disabled while connecting to upstream, client: 172.19.0.1, server: backend, request: "OPTIONS /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:31:47 [error] 30#30: *4 connect() failed (111: Connection refused) while connecting to upstream, client: 172.19.0.1, server: backend, request: "OPTIONS /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:31:47 [warn] 30#30: *4 upstream server temporarily disabled while connecting to upstream, client: 172.19.0.1, server: backend, request: "OPTIONS /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:31:48 [error] 30#30: *4 no live upstreams while connecting to upstream, client: 172.19.0.1, server: backend, request: "OPTIONS /getUsers HTTP/1.1", upstream: "http://localhost/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:31:56 [error] 30#30: *4 no live upstreams while connecting to upstream, client: 172.19.0.1, server: backend, request: "OPTIONS /getUsers HTTP/1.1", upstream: "http://localhost/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:34:51 [error] 31#31: *9 connect() failed (111: Connection refused) while connecting to upstream, client: 172.19.0.1, server: backend, request: "GET /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost"
+2025/09/24 19:34:51 [warn] 31#31: *9 upstream server temporarily disabled while connecting to upstream, client: 172.19.0.1, server: backend, request: "GET /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost"
+2025/09/24 19:34:51 [error] 31#31: *9 connect() failed (111: Connection refused) while connecting to upstream, client: 172.19.0.1, server: backend, request: "GET /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost"
+2025/09/24 19:34:51 [warn] 31#31: *9 upstream server temporarily disabled while connecting to upstream, client: 172.19.0.1, server: backend, request: "GET /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost"
+2025/09/24 19:39:27 [error] 32#32: *12 connect() failed (111: Connection refused) while connecting to upstream, client: 172.19.0.1, server: backend, request: "OPTIONS /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:39:27 [warn] 32#32: *12 upstream server temporarily disabled while connecting to upstream, client: 172.19.0.1, server: backend, request: "OPTIONS /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:39:27 [error] 32#32: *12 connect() failed (111: Connection refused) while connecting to upstream, client: 172.19.0.1, server: backend, request: "OPTIONS /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:39:27 [warn] 32#32: *12 upstream server temporarily disabled while connecting to upstream, client: 172.19.0.1, server: backend, request: "OPTIONS /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:39:27 [error] 32#32: *12 no live upstreams while connecting to upstream, client: 172.19.0.1, server: backend, request: "OPTIONS /getUsers HTTP/1.1", upstream: "http://localhost/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:42:13 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:42:13 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:42:13 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:42:13 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:42:48 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:42:48 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:42:48 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:42:48 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:42:50 [error] 29#29: *1 no live upstreams while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://localhost/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:43:34 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:43:34 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:43:34 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:43:34 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:45:06 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:45:06 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:45:06 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:45:06 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:46:43 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:46:43 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:46:43 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:46:43 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:50:43 [error] 30#30: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:50:43 [warn] 30#30: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:50:43 [error] 30#30: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:50:43 [warn] 30#30: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:55:36 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:55:36 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:55:36 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:55:36 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:55:47 [error] 22#22: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:55:47 [warn] 22#22: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:55:47 [error] 22#22: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:55:47 [warn] 22#22: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:58:21 [error] 30#30: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:58:21 [warn] 30#30: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:58:21 [error] 30#30: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:58:21 [warn] 30#30: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:58:21 [error] 30#30: *1 no live upstreams while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://localhost/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:58:28 [error] 30#30: *1 no live upstreams while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://localhost/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 19:58:59 [error] 29#29: *4 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://127.0.0.1:3000/"
+2025/09/24 19:58:59 [warn] 29#29: *4 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://127.0.0.1:3000/"
+2025/09/24 19:58:59 [error] 29#29: *4 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://127.0.0.1:3000/"
+2025/09/24 19:58:59 [warn] 29#29: *4 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://127.0.0.1:3000/"
+2025/09/24 20:03:52 [crit] 1#1: pread() "/etc/nginx/sites-enabled/*.conf" failed (21: Is a directory)
+2025/09/24 20:03:54 [crit] 1#1: pread() "/etc/nginx/sites-enabled/*.conf" failed (21: Is a directory)
+2025/09/24 20:03:55 [crit] 1#1: pread() "/etc/nginx/sites-enabled/*.conf" failed (21: Is a directory)
+2025/09/24 20:03:56 [crit] 1#1: pread() "/etc/nginx/sites-enabled/*.conf" failed (21: Is a directory)
+2025/09/24 20:03:57 [crit] 1#1: pread() "/etc/nginx/sites-enabled/*.conf" failed (21: Is a directory)
+2025/09/24 20:03:59 [crit] 1#1: pread() "/etc/nginx/sites-enabled/*.conf" failed (21: Is a directory)
+2025/09/24 20:04:02 [crit] 1#1: pread() "/etc/nginx/sites-enabled/*.conf" failed (21: Is a directory)
+2025/09/24 20:04:09 [crit] 1#1: pread() "/etc/nginx/sites-enabled/*.conf" failed (21: Is a directory)
+2025/09/24 20:04:22 [crit] 1#1: pread() "/etc/nginx/sites-enabled/*.conf" failed (21: Is a directory)
+2025/09/24 20:04:48 [crit] 1#1: pread() "/etc/nginx/sites-enabled/*.conf" failed (21: Is a directory)
+2025/09/24 20:05:39 [crit] 1#1: pread() "/etc/nginx/sites-enabled/*.conf" failed (21: Is a directory)
+2025/09/24 20:06:04 [warn] 1#1: conflicting server name "backend" on 0.0.0.0:80, ignored
+2025/09/24 20:07:07 [warn] 1#1: conflicting server name "backend" on 0.0.0.0:80, ignored
+2025/09/24 20:07:47 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:07:47 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:07:47 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:07:47 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:09:00 [warn] 1#1: conflicting server name "backend" on 0.0.0.0:80, ignored
+2025/09/24 20:10:12 [warn] 1#1: conflicting server name "backend" on 0.0.0.0:80, ignored
+2025/09/24 20:11:19 [error] 30#30: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:11:19 [warn] 30#30: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:11:19 [error] 30#30: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:11:19 [warn] 30#30: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:16:23 [error] 30#30: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://127.0.0.1:3000/"
+2025/09/24 20:16:23 [warn] 30#30: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://127.0.0.1:3000/"
+2025/09/24 20:16:23 [error] 30#30: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://127.0.0.1:3000/"
+2025/09/24 20:16:23 [warn] 30#30: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://127.0.0.1:3000/"
+2025/09/24 20:16:28 [error] 31#31: *4 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:16:28 [warn] 31#31: *4 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:16:28 [error] 31#31: *4 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:16:28 [warn] 31#31: *4 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:27:43 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:27:43 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:27:43 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:27:43 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:27:43 [error] 29#29: *1 no live upstreams while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://localhost/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:28:27 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:28:27 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:28:27 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:28:27 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:35:10 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4000/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:35:10 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4000/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:35:10 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4000/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:35:10 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4000/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:37:45 [error] 30#30: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:37:45 [warn] 30#30: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:37:45 [error] 30#30: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:37:45 [warn] 30#30: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:39:49 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: localhost, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:39:49 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: localhost, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:39:49 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: localhost, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:39:49 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 172.18.0.1, server: localhost, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://127.0.0.1:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:50:14 [emerg] 1#1: invalid URL prefix in /etc/nginx/sites-enabled/localhost.conf:25
+2025/09/24 20:50:15 [emerg] 1#1: invalid URL prefix in /etc/nginx/sites-enabled/localhost.conf:25
+2025/09/24 20:50:16 [emerg] 1#1: invalid URL prefix in /etc/nginx/sites-enabled/localhost.conf:25
+2025/09/24 20:50:17 [emerg] 1#1: invalid URL prefix in /etc/nginx/sites-enabled/localhost.conf:25
+2025/09/24 20:50:18 [emerg] 1#1: invalid URL prefix in /etc/nginx/sites-enabled/localhost.conf:25
+2025/09/24 20:50:20 [emerg] 1#1: invalid URL prefix in /etc/nginx/sites-enabled/localhost.conf:25
+2025/09/24 20:50:24 [emerg] 1#1: invalid URL prefix in /etc/nginx/sites-enabled/localhost.conf:25
+2025/09/24 20:50:30 [emerg] 1#1: invalid URL prefix in /etc/nginx/sites-enabled/localhost.conf:25
+2025/09/24 20:50:43 [emerg] 1#1: invalid URL prefix in /etc/nginx/sites-enabled/localhost.conf:25
+2025/09/24 20:51:18 [error] 30#30: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://172.18.0.3:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:52:20 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.18.0.1, server: backend, request: "OPTIONS /api/getUsers HTTP/1.1", upstream: "http://172.18.0.3:4040/api/getUsers", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/24 20:53:16 [emerg] 1#1: host not found in upstream "fff" in /etc/nginx/sites-enabled/localhost.conf:25
+2025/09/24 20:53:25 [emerg] 1#1: host not found in upstream "fff" in /etc/nginx/sites-enabled/localhost.conf:25
+2025/09/24 20:53:29 [emerg] 1#1: host not found in upstream "fff" in /etc/nginx/sites-enabled/localhost.conf:25
+2025/09/24 20:53:34 [emerg] 1#1: host not found in upstream "fff" in /etc/nginx/sites-enabled/localhost.conf:25
+2025/09/24 20:53:39 [emerg] 1#1: host not found in upstream "fff" in /etc/nginx/sites-enabled/localhost.conf:25
+2025/09/24 20:53:45 [emerg] 1#1: host not found in upstream "fff" in /etc/nginx/sites-enabled/localhost.conf:25
+2025/09/24 20:53:52 [emerg] 1#1: host not found in upstream "fff" in /etc/nginx/sites-enabled/localhost.conf:25
+2025/09/24 20:54:03 [emerg] 1#1: host not found in upstream "fff" in /etc/nginx/sites-enabled/localhost.conf:25
+2025/09/24 20:54:20 [emerg] 1#1: host not found in upstream "fff" in /etc/nginx/sites-enabled/localhost.conf:25
+2025/09/24 20:54:50 [emerg] 1#1: host not found in upstream "fff" in /etc/nginx/sites-enabled/localhost.conf:25
+2025/09/24 20:55:45 [emerg] 1#1: host not found in upstream "fff" in /etc/nginx/sites-enabled/localhost.conf:25
+2025/09/24 21:14:01 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/24 21:54:52 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/24 21:55:56 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/24 21:57:07 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/24 22:16:51 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/24 22:19:37 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/24 22:20:34 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/24 22:22:17 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/25 10:49:13 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 10:49:22 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 10:49:27 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 10:49:32 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 10:49:41 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 10:49:47 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 10:49:54 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 10:53:07 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 11:33:00 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/25 11:34:12 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/25 12:46:53 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 12:47:01 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 12:47:06 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 12:47:11 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 12:47:16 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 12:47:22 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 12:47:29 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 12:47:40 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 12:47:57 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 12:48:27 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 12:49:22 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 12:50:26 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 12:51:30 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 12:52:35 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 12:53:43 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 12:54:47 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 12:55:51 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 12:56:55 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 12:58:00 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 12:59:08 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:00:12 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:01:16 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:02:20 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:03:28 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:04:33 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:05:37 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:06:41 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:07:45 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:08:53 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:09:58 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:11:02 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:12:06 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:13:10 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:14:18 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:15:22 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:16:27 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:17:31 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:18:39 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:19:47 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:20:51 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:21:56 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:23:00 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:24:04 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:25:12 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:26:20 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:27:24 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:28:32 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:29:37 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:30:41 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:31:45 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:32:49 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:33:57 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:35:02 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:36:06 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:37:10 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:38:14 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:39:23 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:40:27 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:41:35 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:42:43 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:43:47 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:44:51 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:45:55 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:47:00 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:48:08 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:49:12 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:50:20 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:51:24 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:52:29 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:53:33 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:54:37 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:55:45 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:56:49 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:57:53 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 13:58:58 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:00:02 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:01:10 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:02:14 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:03:18 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:04:23 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:05:27 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:06:35 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:07:43 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:08:47 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:09:51 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:10:56 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:12:00 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:13:08 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:14:12 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:15:16 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:16:20 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:17:25 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:18:33 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:19:41 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:20:45 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:21:49 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:22:53 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:24:01 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:25:06 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:26:14 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:26:33 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/25 14:28:25 [error] 24#24: *6 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 172.18.0.1, server: _, request: "GET /api/users-redis HTTP/1.1", upstream: "http://172.18.0.3:4000/users-redis", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/26 10:02:56 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:03:04 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:03:10 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:03:14 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:03:19 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:03:25 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:03:33 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:03:43 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:04:00 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:04:30 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:05:26 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:06:34 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:07:42 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:08:46 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:09:50 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:10:58 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:12:03 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:13:07 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:14:11 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:15:15 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:16:24 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:17:28 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:18:36 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/26 10:19:40 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/27 21:12:38 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/27 21:12:47 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/27 21:12:52 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/27 21:12:57 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/27 21:13:02 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/27 21:29:07 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 09:18:38 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 09:18:47 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 09:18:52 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 09:18:57 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 09:19:06 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 09:19:11 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 09:19:19 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 14:54:25 [error] 30#30: *3 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 172.18.0.1, server: _, request: "GET /api/users-redis HTTP/1.1", upstream: "http://172.18.0.6:4000/users-redis", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/28 15:03:38 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:03:47 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:03:52 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:03:57 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:04:06 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:04:11 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:04:19 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:04:29 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:04:46 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:05:16 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:06:12 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:07:16 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:08:20 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:09:24 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:10:21 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:10:26 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:10:31 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:10:36 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:10:40 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:10:50 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:10:58 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:11:08 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:11:25 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:11:55 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:12:51 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:13:28 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:13:34 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:13:39 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:13:43 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:13:48 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:13:54 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:14:02 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:14:12 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:14:29 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:14:59 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:15:17 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/28 15:15:26 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/28 15:15:31 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/28 15:15:35 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/28 15:15:40 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/28 15:15:46 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/28 15:15:54 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/28 15:16:04 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/28 15:16:21 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/28 15:18:28 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:18:28 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:18:29 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:18:29 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:18:30 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:18:32 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:18:35 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:18:42 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:18:55 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 15:34:33 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/28 15:55:11 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/28 16:42:34 [error] 31#31: *3 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 172.19.0.1, server: _, request: "GET /api/users-redis HTTP/1.1", upstream: "http://172.19.0.3:4000/users-redis", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/28 16:44:17 [error] 29#29: *3 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 172.19.0.1, server: _, request: "GET /api/users-redis HTTP/1.1", upstream: "http://172.19.0.3:4000/users-redis", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/28 16:48:18 [error] 30#30: *2 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 172.19.0.1, server: _, request: "GET /api/users-redis HTTP/1.1", upstream: "http://172.19.0.4:4000/users-redis", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/28 16:51:03 [error] 29#29: *3 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 172.19.0.1, server: _, request: "GET /api/users-redis HTTP/1.1", upstream: "http://172.19.0.3:4000/users-redis", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/28 16:53:39 [error] 30#30: *3 upstream prematurely closed connection while reading response header from upstream, client: 172.19.0.1, server: _, request: "GET /api/users-redis HTTP/1.1", upstream: "http://172.19.0.4:4000/users-redis", host: "localhost", referrer: "http://localhost:3000/"
+2025/09/28 16:53:42 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/28 16:53:47 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 16:53:55 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 16:54:00 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 16:54:05 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 16:54:18 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/28 16:54:23 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 16:54:28 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 16:54:33 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 16:54:38 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/28 16:56:45 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/28 16:57:20 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/28 17:02:13 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/28 17:08:35 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 09:38:41 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/29 09:38:50 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/29 09:38:55 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/29 09:39:00 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/29 09:39:05 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/29 09:39:10 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/29 09:39:18 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/29 10:05:04 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:05:13 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:05:17 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:05:22 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/29 10:05:31 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/29 10:05:37 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/29 10:05:44 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/29 10:05:55 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/29 10:06:14 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:06:19 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:06:24 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:06:29 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:06:34 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:06:40 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:06:47 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:06:58 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:07:15 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:07:44 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:08:32 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:08:37 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:08:42 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:08:46 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:08:51 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:08:57 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:09:05 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:09:19 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:09:36 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:10:06 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:11:02 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:12:06 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:12:48 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:12:53 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:12:57 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:13:02 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:13:07 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:13:13 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:13:20 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:13:31 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:13:48 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:14:22 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:15:21 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:16:29 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:17:33 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:18:41 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:19:50 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:20:54 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:21:58 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:23:02 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:24:06 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:25:15 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:26:19 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:27:23 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:28:27 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:29:36 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:31:43 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:31:48 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:31:53 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:31:59 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/29 10:32:07 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/29 10:32:13 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/29 10:32:21 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/29 10:32:35 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/29 10:32:52 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/29 10:33:22 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/29 10:34:18 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/09/29 10:34:46 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:34:55 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:35:00 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:35:04 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:35:09 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:35:24 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:35:29 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:35:34 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:35:39 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:35:44 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:35:49 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:35:57 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:36:08 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:36:25 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:36:54 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:37:50 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:37:55 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:38:00 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:38:05 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:38:10 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:38:15 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:38:23 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:38:33 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:38:51 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:39:20 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:39:37 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:39:42 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:39:47 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:39:56 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:40:01 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:40:07 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:40:14 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:40:25 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:40:42 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:41:12 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:42:07 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:43:12 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:44:16 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:45:20 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:46:28 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:47:32 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:48:37 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:49:55 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:49:59 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:50:04 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:50:09 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:50:14 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:50:20 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:50:27 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:50:38 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:50:55 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:51:24 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:52:20 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:53:24 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:54:28 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:55:36 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:55:55 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:56:00 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:56:04 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:56:09 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:56:14 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:56:20 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:56:27 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:56:38 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:56:55 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:57:25 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:58:20 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 10:59:25 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 11:00:29 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 11:01:37 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 11:02:41 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 11:03:45 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 11:04:50 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 11:05:54 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 11:07:02 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 11:08:06 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 11:09:10 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 11:10:18 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 11:11:23 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 11:12:27 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 11:13:31 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 11:14:35 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 11:15:43 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 11:16:52 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 11:18:00 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 11:19:04 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 11:20:12 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 11:21:16 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 11:22:20 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/29 11:23:25 [emerg] 1#1: host not found in upstream "frontend" in /etc/nginx/sites-enabled/localhost.conf:22
+2025/09/30 20:08:41 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/01 18:58:43 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/01 18:58:52 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/01 18:58:57 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/01 18:59:01 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/01 18:59:06 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/01 18:59:12 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/01 18:59:19 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/01 18:59:30 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/01 18:59:51 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/01 19:00:21 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/01 19:01:16 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/01 19:02:20 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:36:23 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:36:32 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:36:37 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:36:42 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:36:51 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:36:56 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:37:04 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:37:14 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:37:31 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:38:01 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:38:57 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:40:01 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:41:05 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:42:13 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:43:18 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:44:26 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:45:30 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:46:38 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:47:46 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:48:50 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:49:58 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:51:03 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:52:07 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:53:11 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:54:15 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:55:24 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:56:28 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:57:36 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:58:40 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 12:59:44 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
+2025/10/06 13:01:31 [emerg] 1#1: host not found in upstream "backend" in /etc/nginx/sites-enabled/localhost.conf:6
